@@ -17,6 +17,7 @@ class New_book(BaseModel):
 async def newbook(newbook: New_book):
     return {"data": newbook}
 #
+#
 # # class User(BaseModel):
 # #     user_name: str = Field(default="张三",min_length=2,max_length=10,description="用户名长度要求2-10个字")
 # #     password: str = Field(default="张三",min_length=2,max_length=10,description="用户名长度要求2-10个字")
