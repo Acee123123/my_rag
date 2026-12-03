@@ -18,7 +18,7 @@
 ## 🚀 如何本地运行
 1. 克隆代码并安装依赖：
    `pip install fastapi uvicorn openai zhipuai chromadb pypdf rank_bm25 jieba`
-2. 在 `config.py` 中填入你申请的 API Key。
+2. 在 `my_rag/config.py` 中填入你申请的 API Key。
 3. 运行 `python main.py` 离线构建数据库。
 4. 运行 `python api.py` 启动 Web 服务。
 5. 访问 `http://127.0.0.1:8000/docs` 进行测试。
